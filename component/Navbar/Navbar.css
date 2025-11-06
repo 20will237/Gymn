@@ -1,0 +1,39 @@
+.home_top{
+
+    padding: 15px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.home_top_left{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.home_top .search{
+    width: 260px;
+    background-color: #ededed5e;
+    border-radius: 11px;
+}
+
+.home_top input{
+    font-style: none;
+    outline: none;
+    border: none;
+    background: transparent;
+    width: 100%;
+    padding: 12px;
+}
+
+.home_top_right {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.home_top input:focus{
+    border: 3px solid #9393935e;
+    border-radius: 10px;
+}

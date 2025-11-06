@@ -1,0 +1,40 @@
+.home{
+    width: 100%;
+    border-bottom: 1px solid #828282;
+}
+
+.home hr {
+    border: none;
+    height: 1px;
+    background-color: #e7e7e7; 
+}
+  
+
+.home_main{
+    background-color: #f6f6f6;
+    padding: 10px 40px;
+    min-height: 97vh;
+}
+
+.home_main_top{
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 10px;
+}
+
+.home_main_center{
+    margin-top: 30px;
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 30px;
+}
+
+.home_main_center .graph{
+    height: max(25vw,350px);
+    border-radius: 15px;
+    background-color: #ffff;
+    box-shadow: 2px 1px 7px #d9d9d9;
+}
+
